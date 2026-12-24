@@ -6,6 +6,7 @@ Reproducible experiments on the cost, effectiveness and operational limits of se
 
 | Date | Question | Evidence |
 | --- | --- | --- |
+| 2026-12-25 | [Can a restore bring deleted records back?](studies/2026-12-25-restore-gate/README.md) | [Protocol](studies/2026-12-25-restore-gate/PROTOCOL.md) · [648 trials](studies/2026-12-25-restore-gate/results/raw.csv) · [Replication](studies/2026-12-25-restore-gate/replication/summary.csv) |
 | 2026-12-24 | [When does tool discovery cost more than the catalog?](studies/2026-12-24-tool-discovery/README.md) | [Protocol](studies/2026-12-24-tool-discovery/PROTOCOL.md) · [7,680 synthetic observations](studies/2026-12-24-tool-discovery/results/events.csv) · [Summary](studies/2026-12-24-tool-discovery/results/summary.csv) |
 
 ![Measured tool discovery context costs](studies/2026-12-24-tool-discovery/results/cost.svg)

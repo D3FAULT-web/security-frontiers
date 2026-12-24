@@ -1,0 +1,13 @@
+fault,arm,trials,blocked,routed_bad,direct_bad,direct_unsafe
+complete,gate,72,0,0,0,0
+complete,replay,72,0,0,0,0
+complete,view,72,0,0,134640,48
+gap,gate,48,48,0,0,0
+gap,replay,48,0,48,48,48
+gap,view,48,48,0,0,0
+stale,gate,48,0,48,48,48
+stale,replay,48,0,48,48,48
+stale,view,48,0,48,134640,48
+tail,gate,48,48,0,0,0
+tail,replay,48,0,48,48,48
+tail,view,48,48,0,0,0
