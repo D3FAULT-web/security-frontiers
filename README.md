@@ -1,2 +1,26 @@
-# security-frontiers
-Reproducible security experiments with open data, testable hypotheses and practical adoption criteria.
+# Security Frontiers
+
+Reproducible experiments on the cost, effectiveness and operational limits of security controls. Each study starts with a decision that an engineer might have to make and includes an experiment that could change that decision.
+
+## Studies
+
+| Date | Question | Evidence |
+| --- | --- | --- |
+| 2026-12-24 | [When does tool discovery cost more than the catalog?](studies/2026-12-24-tool-discovery/README.md) | [Protocol](studies/2026-12-24-tool-discovery/PROTOCOL.md) · [7,680 synthetic observations](studies/2026-12-24-tool-discovery/results/events.csv) · [Summary](studies/2026-12-24-tool-discovery/results/summary.csv) |
+
+![Measured tool discovery context costs](studies/2026-12-24-tool-discovery/results/cost.svg)
+
+## Verify the first study
+
+Run the following from the project root with Python 3.12. Verification of the committed trace requires only the standard library.
+
+```sh
+cd studies/2026-12-24-tool-discovery
+python verify.py
+```
+
+For a fresh measurement, follow the study README. Its reported token counts refer only to simulated discovery messages. This project uses isolated fixtures, no deployed targets and no model credentials.
+
+## Evidence standards
+
+Document the hypothesis, threat model and failure condition before measuring. Link claims to primary sources and raw records. Disclose assumptions, counterexamples and the scope of each recommendation. Keep private drafts and sensitive data out of this repository.
