@@ -1,0 +1,46 @@
+name: Research reproducibility
+on:
+  push:
+    branches: [main, 'research/**']
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  tool-discovery:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: studies/2026-12-24-tool-discovery
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python verify.py
+      - run: python -m unittest -v
+      - run: python study.py
+      - run: python verify.py rerun
+      - run: python plot.py rerun
+  restore-gate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    defaults:
+      run:
+        working-directory: studies/2026-12-25-restore-gate
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: sha256sum -c protocol.sha256
+      - run: python -B analysis.py
+      - run: python -B -c "from pathlib import Path; import analysis; analysis.report(Path('replication'))"
+      - run: python -B experiment.py

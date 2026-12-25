@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="590" viewBox="0 0 920 590">
+<rect width="920" height="590" fill="#f7fafc"/><g font-family="DejaVu Sans" fill="#162e45">
+<text x="30" y="42" font-size="25" font-weight="bold">Recovery cost by export volume</text>
+<text x="30" y="74">Checked replay / checked view   ·   Lower is faster   ·   Complete feeds only</text>
+<path d="M549.5061728395062 124V510" stroke="#748294" stroke-dasharray="4 4"/>
+<text x="549.5061728395062" y="103" text-anchor="middle" font-size="13">Parity</text>
+<path d="M617.4074074074074 124V510" stroke="#748294" stroke-dasharray="4 4"/>
+<text x="617.4074074074074" y="120" text-anchor="middle" font-size="13">Budget</text>
+<text x="30" y="160">2k  /  0%</text>
+<text x="145" y="145" fill="#a64517">1×</text>
+<path d="M422.0903218133566 140H586.6115332280924" stroke="#a64517" stroke-width="3"/>
+<circle cx="540.5419920571301" cy="140" r="6" fill="#a64517"/>
+<text x="790" y="145" fill="#a64517">0.97×</text>
+<text x="145" y="176" fill="#00756b">8×</text>
+<path d="M450.5750326083023 171H564.0921800270734" stroke="#00756b" stroke-width="3"/>
+<circle cx="507.67534046714854" cy="171" r="6" fill="#00756b"/>
+<text x="790" y="176" fill="#00756b">0.88×</text>
+<text x="30" y="222">2k  /  1%</text>
+<text x="145" y="207" fill="#a64517">1×</text>
+<path d="M418.1074867549895 202H504.7012229496198" stroke="#a64517" stroke-width="3"/>
+<circle cx="455.76274553948065" cy="202" r="6" fill="#a64517"/>
+<text x="790" y="207" fill="#a64517">0.72×</text>
+<text x="145" y="238" fill="#00756b">8×</text>
+<path d="M431.6060399673454 233H489.0888555728525" stroke="#00756b" stroke-width="3"/>
+<circle cx="455.6171478935629" cy="233" r="6" fill="#00756b"/>
+<text x="790" y="238" fill="#00756b">0.72×</text>
+<text x="30" y="284">2k  /  50%</text>
+<text x="145" y="269" fill="#a64517">1×</text>
+<path d="M457.11548125237874 264H655.5665088257863" stroke="#a64517" stroke-width="3"/>
+<circle cx="522.3641512789357" cy="264" r="6" fill="#a64517"/>
+<text x="790" y="269" fill="#a64517">0.92×</text>
+<text x="145" y="300" fill="#00756b">8×</text>
+<path d="M328.40363637874907 295H436.6545812621491" stroke="#00756b" stroke-width="3"/>
+<circle cx="385.55281457368955" cy="295" r="6" fill="#00756b"/>
+<text x="790" y="300" fill="#00756b">0.52×</text>
+<text x="30" y="346">20k  /  0%</text>
+<text x="145" y="331" fill="#a64517">1×</text>
+<path d="M487.5664133769778 326H553.0486312829864" stroke="#a64517" stroke-width="3"/>
+<circle cx="510.5330433089513" cy="326" r="6" fill="#a64517"/>
+<text x="790" y="331" fill="#a64517">0.89×</text>
+<text x="145" y="362" fill="#00756b">8×</text>
+<path d="M486.57310059600223 357H552.1700931854473" stroke="#00756b" stroke-width="3"/>
+<circle cx="508.5296229111993" cy="357" r="6" fill="#00756b"/>
+<text x="790" y="362" fill="#00756b">0.88×</text>
+<text x="30" y="408">20k  /  1%</text>
+<text x="145" y="393" fill="#a64517">1×</text>
+<path d="M421.95467073694 388H521.8552799935367" stroke="#a64517" stroke-width="3"/>
+<circle cx="484.2287075964449" cy="388" r="6" fill="#a64517"/>
+<text x="790" y="393" fill="#a64517">0.81×</text>
+<text x="145" y="424" fill="#00756b">8×</text>
+<path d="M427.8015470111618 419H483.4778196343148" stroke="#00756b" stroke-width="3"/>
+<circle cx="454.60467881877105" cy="419" r="6" fill="#00756b"/>
+<text x="790" y="424" fill="#00756b">0.72×</text>
+<text x="30" y="470">20k  /  50%</text>
+<text x="145" y="455" fill="#a64517">1×</text>
+<path d="M547.5795555067466 450H684.2274793048258" stroke="#a64517" stroke-width="3"/>
+<circle cx="621.0527431433089" cy="450" r="6" fill="#a64517"/>
+<text x="790" y="455" fill="#a64517">1.21×</text>
+<text x="145" y="486" fill="#00756b">8×</text>
+<path d="M356.4944971686583 481H406.9529416216039" stroke="#00756b" stroke-width="3"/>
+<circle cx="396.55466935661866" cy="481" r="6" fill="#00756b"/>
+<text x="790" y="486" fill="#00756b">0.55×</text>
+<text x="30" y="542">Rows / deleted share    ·    1× or 8× full ID scans    ·    Paired median and 95% bootstrap interval</text>
+<text x="30" y="570">12 seeds per row   ·   SQLite   ·   Synthetic records   ·   2026-12-25-R</text></g></svg>
