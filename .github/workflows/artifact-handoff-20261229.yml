@@ -1,0 +1,29 @@
+name: Artifact handoff 2026-12-29
+on:
+  push:
+    branches: [main, research/2026-12-29]
+    paths:
+      - 'studies/2026-12-29-artifact-handoff/**'
+      - '.github/workflows/artifact-handoff-20261229.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'studies/2026-12-29-artifact-handoff/**'
+      - '.github/workflows/artifact-handoff-20261229.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    if: github.event_name != 'pull_request' || github.event.pull_request.head.repo.full_name == github.repository
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - name: Verify stored evidence and repeat offline
+        working-directory: studies/2026-12-29-artifact-handoff
+        run: |
+          /usr/bin/python3 -I -c 'import sys; assert sys.version_info[:2] == (3, 12)'
+          PATH=/usr/bin:/bin sh reproduce.sh

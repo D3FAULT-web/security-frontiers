@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="680" viewBox="0 0 1120 680">
+<rect width="1120" height="680" fill="#f6f7f2"/>
+<g font-family="DejaVu Sans,sans-serif" fill="#163144">
+<text x="48" y="55" font-size="35" font-weight="700">When does sealing pay for itself?</text>
+<text x="48" y="94" font-size="20" font-weight="400">Batch time relative to verifying every read   /   lower is faster   /   31 paired blocks per row</text>
+<text x="48" y="143" font-size="17" font-weight="700">Artifact</text>
+<text x="180" y="143" font-size="17" font-weight="700">Readers</text>
+<text x="825" y="143" font-size="17" font-weight="700">Median  [95% bootstrap CI]</text>
+<path d="M280.0 155v410" stroke="#82939b" stroke-dasharray="4 4"/>
+<text x="270.0" y="590" font-size="15" font-weight="400">0.00</text>
+<path d="M496.75 155v410" stroke="#82939b" stroke-dasharray="4 4"/>
+<text x="486.75" y="145" font-size="15" font-weight="400">0.85</text>
+<path d="M535.0 155v410" stroke="#82939b" stroke-dasharray="4 4"/>
+<text x="525.0" y="590" font-size="15" font-weight="400">1.00</text>
+<path d="M790.0 155v410" stroke="#82939b" stroke-dasharray="4 4"/>
+<text x="780.0" y="590" font-size="15" font-weight="400">2.00</text>
+<text x="48" y="181" font-size="21" font-weight="700">4 KiB</text>
+<text x="205" y="181" font-size="18" font-weight="400">1</text>
+<path d="M720.94 175H742.5" stroke="#b14723" stroke-width="4"/>
+<circle cx="731.35" cy="175" r="7" fill="#b14723"/>
+<text x="825" y="181" font-size="18" font-weight="400">1.77   [1.73, 1.81]</text>
+<text x="205" y="221" font-size="18" font-weight="400">2</text>
+<path d="M571.24 215H584.61" stroke="#b14723" stroke-width="4"/>
+<circle cx="576.36" cy="215" r="7" fill="#b14723"/>
+<text x="825" y="221" font-size="18" font-weight="400">1.16   [1.14, 1.19]</text>
+<text x="205" y="261" font-size="18" font-weight="400">4</text>
+<path d="M485.5 255H491.34" stroke="#007368" stroke-width="4"/>
+<circle cx="486.47" cy="255" r="7" fill="#007368"/>
+<text x="825" y="261" font-size="18" font-weight="400">0.81   [0.81, 0.83]</text>
+<text x="205" y="301" font-size="18" font-weight="400">8</text>
+<path d="M435.36 295H448.59" stroke="#007368" stroke-width="4"/>
+<circle cx="438.3" cy="295" r="7" fill="#007368"/>
+<text x="825" y="301" font-size="18" font-weight="400">0.62   [0.61, 0.66]</text>
+<text x="205" y="341" font-size="18" font-weight="400">16</text>
+<path d="M410.7 335H416.35" stroke="#007368" stroke-width="4"/>
+<circle cx="412.73" cy="335" r="7" fill="#007368"/>
+<text x="825" y="341" font-size="18" font-weight="400">0.52   [0.51, 0.53]</text>
+<text x="48" y="395" font-size="21" font-weight="700">1 MiB</text>
+<text x="205" y="395" font-size="18" font-weight="400">1</text>
+<path d="M608.01 389H680.69" stroke="#b14723" stroke-width="4"/>
+<circle cx="628.79" cy="389" r="7" fill="#b14723"/>
+<text x="825" y="395" font-size="18" font-weight="400">1.37   [1.29, 1.57]</text>
+<text x="205" y="435" font-size="18" font-weight="400">2</text>
+<path d="M480.12 429H520.66" stroke="#b14723" stroke-width="4"/>
+<circle cx="494.73" cy="429" r="7" fill="#b14723"/>
+<text x="825" y="435" font-size="18" font-weight="400">0.84   [0.78, 0.94]</text>
+<text x="205" y="475" font-size="18" font-weight="400">4</text>
+<path d="M424.2 469H464.81" stroke="#007368" stroke-width="4"/>
+<circle cx="438.57" cy="469" r="7" fill="#007368"/>
+<text x="825" y="475" font-size="18" font-weight="400">0.62   [0.57, 0.72]</text>
+<text x="205" y="515" font-size="18" font-weight="400">8</text>
+<path d="M398.45 509H423.83" stroke="#007368" stroke-width="4"/>
+<circle cx="411.86" cy="509" r="7" fill="#007368"/>
+<text x="825" y="515" font-size="18" font-weight="400">0.52   [0.46, 0.56]</text>
+<text x="205" y="555" font-size="18" font-weight="400">16</text>
+<path d="M379.28 549H396.93" stroke="#007368" stroke-width="4"/>
+<circle cx="388.37" cy="549" r="7" fill="#007368"/>
+<text x="825" y="555" font-size="18" font-weight="400">0.42   [0.39, 0.46]</text>
+<text x="48" y="635" font-size="18" font-weight="700">Teal marks an upper bound below 0.85. Orange marks all other cells.</text>
+<text x="48" y="662" font-size="16" font-weight="400">Local Linux experiment   /   sequential readers   /   warm synthetic files   /   no IPC cost</text>
+</g></svg>
