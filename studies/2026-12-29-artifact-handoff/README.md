@@ -2,7 +2,7 @@
 
 2026-12-29-R · Reference implementation 1.0 · **CONDITIONAL**
 
-A worker pool needs exactly the bytes approved for one batch. In this experiment keeping the original file open preserved the release through pathname replacement. It did not preserve it through an in-place update. A verified private byte string gave the best median time among the three designs with zero wrong reads in every measured cell of the primary run. Use that option when readers share trusted memory.
+A worker pool needs exactly the bytes approved for one batch. In this experiment keeping the original file open preserved the release through pathname replacement. It did not preserve it through an in-place update. A verified private byte string had a lower median time than sealing in all ten primary cells. Per-reader verification narrowly beat private bytes at 4 KiB with one reader (8,003 versus 8,092 ns). Use that option when readers share trusted memory.
 
 For a descriptor interface, sealing passed the 15% savings criterion against verification per reader in five of ten cells in both runs. The sixth candidate changed classification. [Decision and migration](decision.md) · [Protocol](protocol.md) · [Source ledger](claims.md)
 
