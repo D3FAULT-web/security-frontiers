@@ -1,0 +1,30 @@
+name: Fork boundary 2026-12-30
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'studies/2026-12-30-fork-boundary/**'
+      - '.github/workflows/fork-boundary-20261230.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'studies/2026-12-30-fork-boundary/**'
+      - '.github/workflows/fork-boundary-20261230.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'D3FAULT-web' && github.head_ref == 'research/2026-12-30')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Compile, test, verify both traces and replay
+        run: |
+          uname -sr
+          gcc --version
+          python3 --version
+          sh studies/2026-12-30-fork-boundary/run.sh

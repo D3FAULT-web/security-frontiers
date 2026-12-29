@@ -1,0 +1,8 @@
+CONDITIONAL
+Passing cost cells (6/8) in work/order/pages format
+sparse/early/1
+sparse/late/1024
+dense/early/1
+dense/early/1024
+dense/late/1
+dense/late/1024

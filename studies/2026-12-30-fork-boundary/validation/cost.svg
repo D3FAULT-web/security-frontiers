@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650">
+<rect width="1100" height="650" fill="#101e33"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#f2f6fa">
+<text x="42" y="54" fill="#f2f6fa" text-anchor="start" font-size="33">Does resetting before callbacks cost more?</text>
+<text x="42" y="91" fill="#bfd6ec" text-anchor="start" font-size="20">WIPEONFORK minus child DONTNEED  /  paired launch time, microseconds</text>
+<path d="M530 143 L530 559" stroke="#a4bbd3" stroke-width="2"/>
+<path d="M564.5 143 L564.5 559" stroke="#ffbd75" stroke-width="2"/>
+<text x="530" y="131" fill="#f2f6fa" text-anchor="middle" font-size="15">0</text>
+<text x="564.5" y="131" fill="#ffbd75" text-anchor="middle" font-size="15">+250</text>
+<text x="42" y="131" fill="#f2f6fa" text-anchor="start" font-size="16">Writes / observer / size</text>
+<text x="811" y="131" fill="#f2f6fa" text-anchor="start" font-size="16">Median [95% interval]</text>
+<text x="42" y="180" fill="#f2f6fa" text-anchor="start" font-size="18">sparse / early / 4 KiB</text>
+<path d="M510.1 174 L592.4 174" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="555.9" cy="174" r="7" fill="#ffbd75"/>
+<text x="811" y="180" fill="#ffbd75" text-anchor="start" font-size="17">+187.9 [-144.3, +452.2]</text>
+<text x="42" y="231" fill="#f2f6fa" text-anchor="start" font-size="18">sparse / early / 4 MiB</text>
+<path d="M422.4 225 L518.3 225" stroke="#62e1c0" stroke-width="4"/>
+<circle cx="482.0" cy="225" r="7" fill="#62e1c0"/>
+<text x="811" y="231" fill="#62e1c0" text-anchor="start" font-size="17">-348.0 [-779.6, -84.8]</text>
+<text x="42" y="282" fill="#f2f6fa" text-anchor="start" font-size="18">sparse / late / 4 KiB</text>
+<path d="M509.7 276 L572.0 276" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="536.2" cy="276" r="7" fill="#ffbd75"/>
+<text x="811" y="282" fill="#ffbd75" text-anchor="start" font-size="17">+44.6 [-147.0, +304.3]</text>
+<text x="42" y="333" fill="#f2f6fa" text-anchor="start" font-size="18">sparse / late / 4 MiB</text>
+<path d="M483.6 327 L622.7 327" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="511.3" cy="327" r="7" fill="#ffbd75"/>
+<text x="811" y="333" fill="#ffbd75" text-anchor="start" font-size="17">-135.4 [-335.9, +671.4]</text>
+<text x="42" y="384" fill="#f2f6fa" text-anchor="start" font-size="18">dense / early / 4 KiB</text>
+<path d="M517.4 378 L594.4 378" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="544.1" cy="378" r="7" fill="#ffbd75"/>
+<text x="811" y="384" fill="#ffbd75" text-anchor="start" font-size="17">+101.9 [-91.5, +466.5]</text>
+<text x="42" y="435" fill="#f2f6fa" text-anchor="start" font-size="18">dense / early / 4 MiB</text>
+<path d="M285.0 429 L632.8 429" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="377.9" cy="429" r="7" fill="#ffbd75"/>
+<text x="811" y="435" fill="#ffbd75" text-anchor="start" font-size="17">-1102.1 [-1775.0, +745.1]</text>
+<text x="42" y="486" fill="#f2f6fa" text-anchor="start" font-size="18">dense / late / 4 KiB</text>
+<path d="M483.0 480 L593.8 480" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="544.4" cy="480" r="7" fill="#ffbd75"/>
+<text x="811" y="486" fill="#ffbd75" text-anchor="start" font-size="17">+104.0 [-340.6, +462.1]</text>
+<text x="42" y="537" fill="#f2f6fa" text-anchor="start" font-size="18">dense / late / 4 MiB</text>
+<path d="M405.0 531 L565.5 531" stroke="#ffbd75" stroke-width="4"/>
+<circle cx="526.7" cy="531" r="7" fill="#ffbd75"/>
+<text x="811" y="537" fill="#ffbd75" text-anchor="start" font-size="17">-24.3 [-905.4, +257.2]</text>
+<text x="42" y="597" fill="#bfd6ec" text-anchor="start" font-size="17">Left of zero favors WIPEONFORK. Orange intervals exceed the pilot budget.</text>
+<text x="42" y="625" fill="#a4bbd3" text-anchor="start" font-size="16">31 pairs per row   /   2,000 bootstrap draws   /   synthetic data on one Linux host</text>
+</g></svg>
