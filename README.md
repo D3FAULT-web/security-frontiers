@@ -6,6 +6,7 @@ Reproducible experiments on the cost, effectiveness and operational limits of se
 
 | Date | Question | Evidence |
 | --- | --- | --- |
+| 2026-12-30 | [What can a child read before fork returns?](studies/2026-12-30-fork-boundary/README.md) | [Protocol](studies/2026-12-30-fork-boundary/protocol.md) · [Outcomes](studies/2026-12-30-fork-boundary/results/outcomes.csv) · [Three runs](studies/2026-12-30-fork-boundary/decision.md) |
 | 2026-12-29 | [What survives between verification and the last read?](studies/2026-12-29-artifact-handoff/README.md) | [Protocol](studies/2026-12-29-artifact-handoff/protocol.md) · [Fault matrix](studies/2026-12-29-artifact-handoff/results/faults.csv) · [Cost](studies/2026-12-29-artifact-handoff/results/cost.svg) |
 | 2026-12-26 | [Can two valid policies produce an unintended grant?](studies/2026-12-26-policy-snapshot/README.md) | [Protocol](studies/2026-12-26-policy-snapshot/PROTOCOL.md) · [2,160 trials](studies/2026-12-26-policy-snapshot/results/raw.csv) · [Outcomes](studies/2026-12-26-policy-snapshot/results/outcomes.svg) |
 | 2026-12-25 | [Can a restore bring deleted records back?](studies/2026-12-25-restore-gate/README.md) | [Protocol](studies/2026-12-25-restore-gate/PROTOCOL.md) · [648 trials](studies/2026-12-25-restore-gate/results/raw.csv) · [Replication](studies/2026-12-25-restore-gate/replication/summary.csv) |

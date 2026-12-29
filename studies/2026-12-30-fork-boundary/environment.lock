@@ -1,0 +1,9 @@
+Measurement host (informational exact versions, no downloads)
+Linux 6.18.64 x86_64, 4096 bytes/page
+glibc 2.41 Debian 2.41-12+deb13u6
+gcc 14.2.0 -std=c11 -Wall -Wextra -Werror -O2 -pthread
+CPython 3.12.16 -I, standard library only
+No pip, linked third-party code, external datasets, containers or services.
+CI compatibility target ubuntu-24.04 with preinstalled gcc, glibc and python3.
+CI runner patches and kernel can drift. No promise of binary-identical replay.
+Clean validation from ZIP on the same host with system CPython 3.13.5 and a clean environment.
