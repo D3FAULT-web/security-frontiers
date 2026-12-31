@@ -1,0 +1,86 @@
+{
+  "arms": {
+    "sink": {
+      "queue": 96,
+      "err_on": 24,
+      "err_off": 0,
+      "output": 0,
+      "uncounted": 120,
+      "known_loss": 0,
+      "new_loss": 30,
+      "free_us": 8.7088,
+      "full_us": 7.3782
+    },
+    "prepare": {
+      "queue": 0,
+      "err_on": 24,
+      "err_off": 0,
+      "output": 0,
+      "uncounted": 120,
+      "known_loss": 0,
+      "new_loss": 30,
+      "free_us": 10.0919,
+      "full_us": 9.8744
+    },
+    "filter": {
+      "queue": 0,
+      "err_on": 0,
+      "err_off": 0,
+      "output": 0,
+      "uncounted": 120,
+      "known_loss": 0,
+      "new_loss": 30,
+      "free_us": 10.2451,
+      "full_us": 11.2068
+    },
+    "count_prepare": {
+      "queue": 0,
+      "err_on": 0,
+      "err_off": 0,
+      "output": 0,
+      "uncounted": 0,
+      "known_loss": 0,
+      "new_loss": 30,
+      "free_us": 10.9101,
+      "full_us": 9.1806
+    },
+    "count_filter": {
+      "queue": 0,
+      "err_on": 0,
+      "err_off": 0,
+      "output": 0,
+      "uncounted": 0,
+      "known_loss": 0,
+      "new_loss": 30,
+      "free_us": 10.7443,
+      "full_us": 12.119
+    },
+    "source": {
+      "queue": 0,
+      "err_on": 0,
+      "err_off": 0,
+      "output": 0,
+      "uncounted": 0,
+      "known_loss": 0,
+      "new_loss": 30,
+      "free_us": 7.0963,
+      "full_us": 7.2341
+    }
+  },
+  "placement_pp": 50.0,
+  "placement_supported": true,
+  "paired_us": [
+    -0.01996,
+    -0.70636,
+    0.73012
+  ],
+  "drift_loss_pct": {
+    "0": 0.0,
+    "1": 1.0,
+    "2": 2.0,
+    "5": 5.0,
+    "25": 25.0
+  },
+  "recovery": true,
+  "decision": "CONDITIONAL"
+}

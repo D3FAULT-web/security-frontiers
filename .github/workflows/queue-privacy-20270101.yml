@@ -1,0 +1,29 @@
+name: Queue privacy 2027-01-01
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'studies/2027-01-01-queue-privacy/**'
+      - '.github/workflows/queue-privacy-20270101.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'studies/2027-01-01-queue-privacy/**'
+      - '.github/workflows/queue-privacy-20270101.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'D3FAULT-web' && github.head_ref == 'research/2027-01-01')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Check original evidence and rerun isolated fixtures
+        working-directory: studies/2027-01-01-queue-privacy
+        run: |
+          export PATH=/usr/bin:/bin
+          sh run.sh
