@@ -1,0 +1,7 @@
+arm,first_rejected,delivered,counted
+sink,1,READ,0
+prepare,1,READ,0
+filter,1,READ,0
+count_prepare,1,READ,1
+count_filter,1,READ,1
+source,1,READ,1

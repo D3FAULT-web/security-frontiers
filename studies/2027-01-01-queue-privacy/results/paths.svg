@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610">
+<rect width="1080" height="610" fill="#112338"/>
+<g font-family="sans-serif" fill="#f1f6fa">
+<text x="44" y="61" font-size="38" fill="#edf5fb">Where did the private marker appear?</text>
+<text x="44" y="102" font-size="21" fill="#a6bed4">CPython 3.12  /  Synthetic records  /  Counts within each column</text>
+<text x="44" y="172" font-size="20" fill="#7ee7cd">Configuration</text>
+<text x="300" y="172" font-size="20" fill="#7ee7cd">Queue  /  96</text>
+<text x="560" y="172" font-size="20" fill="#7ee7cd">stderr  /  48</text>
+<text x="810" y="172" font-size="20" fill="#7ee7cd">Uncounted  /  120</text>
+<text x="44" y="220" font-size="20" fill="#edf5fb">sink</text>
+<rect x="300" y="206" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="300" y="206" width="138.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="450" y="220" font-size="20" fill="#edf5fb">96</text>
+<rect x="560" y="206" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="560" y="206" width="69.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="710" y="220" font-size="20" fill="#edf5fb">24</text>
+<rect x="810" y="206" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="810" y="206" width="138.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="960" y="220" font-size="20" fill="#edf5fb">120</text>
+<text x="44" y="268" font-size="20" fill="#edf5fb">prepare</text>
+<rect x="300" y="254" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="300" y="254" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="450" y="268" font-size="20" fill="#edf5fb">0</text>
+<rect x="560" y="254" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="560" y="254" width="69.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="710" y="268" font-size="20" fill="#edf5fb">24</text>
+<rect x="810" y="254" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="810" y="254" width="138.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="960" y="268" font-size="20" fill="#edf5fb">120</text>
+<text x="44" y="316" font-size="20" fill="#edf5fb">filter</text>
+<rect x="300" y="302" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="300" y="302" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="450" y="316" font-size="20" fill="#edf5fb">0</text>
+<rect x="560" y="302" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="560" y="302" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="710" y="316" font-size="20" fill="#edf5fb">0</text>
+<rect x="810" y="302" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="810" y="302" width="138.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="960" y="316" font-size="20" fill="#edf5fb">120</text>
+<text x="44" y="364" font-size="20" fill="#edf5fb">count_prepare</text>
+<rect x="300" y="350" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="300" y="350" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="450" y="364" font-size="20" fill="#edf5fb">0</text>
+<rect x="560" y="350" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="560" y="350" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="710" y="364" font-size="20" fill="#edf5fb">0</text>
+<rect x="810" y="350" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="810" y="350" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="960" y="364" font-size="20" fill="#edf5fb">0</text>
+<text x="44" y="412" font-size="20" fill="#edf5fb">count_filter</text>
+<rect x="300" y="398" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="300" y="398" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="450" y="412" font-size="20" fill="#edf5fb">0</text>
+<rect x="560" y="398" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="560" y="398" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="710" y="412" font-size="20" fill="#edf5fb">0</text>
+<rect x="810" y="398" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="810" y="398" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="960" y="412" font-size="20" fill="#edf5fb">0</text>
+<text x="44" y="460" font-size="20" fill="#edf5fb">source</text>
+<rect x="300" y="446" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="300" y="446" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="450" y="460" font-size="20" fill="#edf5fb">0</text>
+<rect x="560" y="446" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="560" y="446" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="710" y="460" font-size="20" fill="#edf5fb">0</text>
+<rect x="810" y="446" width="138" height="12" rx="4" fill="#304860"/>
+<rect x="810" y="446" width="0.0" height="12" rx="4" fill="#ffa77f"/>
+<text x="960" y="460" font-size="20" fill="#edf5fb">0</text>
+<text x="44" y="520" font-size="19" fill="#edf5fb">Queue counts cover accepted private events. stderr covers rejected private events</text>
+<text x="44" y="549" font-size="19" fill="#edf5fb">with diagnostics enabled. The last column counts drops without a counter increment.</text>
+<text x="44" y="582" font-size="18" fill="#7ee7cd">No final output contained a marker.</text>
+</g></svg>
