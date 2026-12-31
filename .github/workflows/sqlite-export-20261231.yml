@@ -1,0 +1,27 @@
+name: SQLite export 2026-12-31
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'studies/2026-12-31-sqlite-export/**'
+      - '.github/workflows/sqlite-export-20261231.yml'
+  pull_request:
+    branches: [main]
+    paths:
+      - 'studies/2026-12-31-sqlite-export/**'
+      - '.github/workflows/sqlite-export-20261231.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    if: github.event_name != 'pull_request' || (github.event.pull_request.head.repo.full_name == github.repository && github.event.pull_request.user.login == 'D3FAULT-web' && github.head_ref == 'research/2026-12-31')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@de0fac2e4500dabe0009e67214ff5f5447ce83dd
+        with:
+          persist-credentials: false
+      - name: Verify evidence and regenerate synthetic pairs
+        working-directory: studies/2026-12-31-sqlite-export
+        run: sh run.sh

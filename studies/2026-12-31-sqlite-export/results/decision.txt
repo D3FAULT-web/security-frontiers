@@ -1,0 +1,4 @@
+CONDITIONAL
+exports=1280 invalid=0 marker_hits=0
+controls_changed=0/256 proposal_invalid=0/320
+dual_reduction_pp=100.00 eligible_cells=10/10
