@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="488" viewBox="0 0 920 488">
+<rect width="920" height="488" fill="#f5f8fa"/><g font-family="sans-serif" fill="#132e45">
+<text x="35" y="48" font-size="32">The cost of waiting for sequence 1</text>
+<text x="35" y="82" font-size="18">Distinct delivered IDs still missing after sorted retry  /  SQLite, 32 positions</text>
+<text x="35" y="130" font-size="21">32 successors arrive first</text>
+<text x="35" y="170" font-size="17">Trailing</text>
+<rect x="164" y="150" width="600" height="25" fill="#dae4eb"/>
+<rect x="164" y="150" width="6.25" height="25" fill="#b45224"/>
+<text x="782" y="170" font-size="19">1 / 96</text>
+<text x="35" y="213" font-size="17">Prefix</text>
+<rect x="164" y="193" width="600" height="25" fill="#dae4eb"/>
+<rect x="164" y="193" width="0.00" height="25" fill="#00766c"/>
+<text x="782" y="213" font-size="19">0 / 96</text>
+<text x="35" y="285" font-size="21">Sequence 1 never arrives</text>
+<text x="35" y="325" font-size="17">Trailing</text>
+<rect x="164" y="305" width="600" height="25" fill="#dae4eb"/>
+<rect x="164" y="305" width="0.00" height="25" fill="#b45224"/>
+<text x="782" y="325" font-size="19">0 / 95</text>
+<text x="35" y="368" font-size="17">Prefix</text>
+<rect x="164" y="348" width="600" height="25" fill="#dae4eb"/>
+<rect x="164" y="348" width="404.21" height="25" fill="#00766c"/>
+<text x="782" y="368" font-size="19">64 / 95</text>
+<text x="35" y="436" font-size="17">A permanent receipt per ID completed both cases without duplicate effects.</text>
+<text x="35" y="465" font-size="15">Synthetic, single stream. Missing work excludes IDs never delivered.</text>
+</g></svg>

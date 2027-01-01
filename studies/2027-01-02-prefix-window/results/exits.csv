@@ -1,0 +1,10 @@
+policy,fault,exit,reopened,retry,final,integrity
+exact,before,72,0,apply,1,ok
+exact,after,73,1,seen,1,ok
+exact,split,71,1,apply,2,ok
+ttl,before,72,0,apply,1,ok
+ttl,after,73,1,seen,1,ok
+trailing,before,72,0,apply,1,ok
+trailing,after,73,1,seen,1,ok
+prefix,before,72,0,apply,1,ok
+prefix,after,73,1,seen,1,ok
