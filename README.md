@@ -6,6 +6,7 @@ Reproducible experiments on the cost, effectiveness and operational limits of se
 
 | Date | Question | Evidence |
 | --- | --- | --- |
+| 2027-01-02 | [Which end of a replay window should move?](studies/2027-01-02-prefix-window/README.md) | [Protocol](studies/2027-01-02-prefix-window/protocol.md) · [Recovery](studies/2027-01-02-prefix-window/results/recovery.svg) · [Decision](studies/2027-01-02-prefix-window/decision.md) |
 | 2027-01-01 | [Can a full logging queue undo redaction?](studies/2027-01-01-queue-privacy/README.md) | [Protocol](studies/2027-01-01-queue-privacy/protocol.md) · [Exposure counts](studies/2027-01-01-queue-privacy/results/paths.svg) · [Decision](studies/2027-01-01-queue-privacy/decision.md) |
 | 2026-12-31 | [Can identical rows reveal different tenant histories?](studies/2026-12-31-sqlite-export/README.md) | [Protocol](studies/2026-12-31-sqlite-export/protocol.md) · [Paired exports](studies/2026-12-31-sqlite-export/results/pairs.svg) · [Decision](studies/2026-12-31-sqlite-export/decision.md) |
 | 2026-12-30 | [What can a child read before fork returns?](studies/2026-12-30-fork-boundary/README.md) | [Protocol](studies/2026-12-30-fork-boundary/protocol.md) · [Outcomes](studies/2026-12-30-fork-boundary/results/outcomes.csv) · [Three runs](studies/2026-12-30-fork-boundary/decision.md) |
