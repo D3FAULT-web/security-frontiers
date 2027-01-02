@@ -1,0 +1,7 @@
+arm,worker,callback,either,trace_fail,locale_profile_fail,median_us
+default,864,864,864,960,960,23.286
+scrub,576,576,576,960,960,25.775
+explicit,0,0,0,0,1440,22.376
+task_only,0,864,864,960,1440,26.393
+shared,0,576,576,0,1440,24.049
+pair,0,0,0,0,1440,24.235

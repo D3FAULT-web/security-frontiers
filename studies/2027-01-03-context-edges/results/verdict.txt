@@ -1,0 +1,4 @@
+CONDITIONAL
+Best paired reductions out of 32 {'scrub': 32, 'task_only': 32}
+Paired median us/job -0.400, 95% bootstrap [-1.793, 4.958]
+Block differences [-18.714, 19.654]
