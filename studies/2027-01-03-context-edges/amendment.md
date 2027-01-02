@@ -1,0 +1,5 @@
+# Measurement amendment • 3 January 2027, before the corrected run
+
+The original adapter passed context=None to add_done_callback for the default and task-only policies. In combined early_B success, both callbacks saw the worker label and the correct trace. This contradicts the intended registration snapshot comparator. Preserve that run intact in results/original. Its primary timing interval crosses 5 us. Do not replace the original cost gate with a favorable repeat.
+
+Add a paired semantic control using omission of the keyword for those callback registrations only. Keep create_task unchanged. Repeat the full matrix and timing design. Use omission for the documented practice comparison. Report both decisions and require both timing gates to pass for adoption. Treat the original as an explicit-None adapter sensitivity test. Do not infer a portable behavior, a runtime defect or a general exposure rate. Check trace plus locale in a separate functional extension using an explicit allowlisted language. No change to thresholds.
